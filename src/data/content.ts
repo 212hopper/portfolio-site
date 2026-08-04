@@ -28,7 +28,7 @@ export const skills = [
   },
   {
     category: "Software & Tools",
-    items: ["EVS LSM/IP Director", "Ross Routing", "Grass Valley Automation", "Adobe Creative Suite", "Microsoft Office"],
+    items: ["EVS LSM/IP Director", "Ross Routing", "Grass Valley Automation", "Amagi Automation", "Adobe Creative Suite", "Microsoft Office"],
   },
 ];
 
@@ -77,7 +77,7 @@ export const experience = [
   },
   {
     company: "Freelance, Worldwide",
-    role: "Camera Operator & Online Video Editor",
+    role: "Engineer & Multi Skilled Operator",
     period: "2009 — Present",
     description: "Seventeen years of freelance experience across the global media industry, developing a broad and adaptable broadcast skill set.",
     current: true,
@@ -88,7 +88,7 @@ export const projects = [
   {
     title: "Expand DAZN Broadcast Engineering Support to Hyderabad",
     role: "Training & Launch Support",
-    description: "Led a five-week training and knowledge transfer programme in Hyderabad, India, upskilling a newly established support engineering team in transmission operations and broadcast workflows. Responsible for signing off on the transmission infrastructure build, ensuring the team and systems met DAZN Group's operational standards prior to go-live.",
+    description: "Led a five-week training and knowledge transfer programme in Hyderabad, India; upskilling a newly established support engineering team in transmission operations and broadcast workflows. Responsible for signing off on the transmission infrastructure build, ensuring the team and systems met DAZN Group's operational standards prior to go-live.",
     tags: ["Training", "New Build Sign Off ", "Facility Launch"],
   },
   {

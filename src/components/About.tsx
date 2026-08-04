@@ -27,7 +27,7 @@ export default function About() {
             About Me
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-[#f0f0f0]">
-            The Person Behind The Kit
+            The Person Behind The Work
           </h2>
         </motion.div>
 

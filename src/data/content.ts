@@ -86,10 +86,16 @@ export const experience = [
 
 export const projects = [
   {
+    title: "FIFA World Cup 2026 - DAZN",
+    role: "EVS Operation, Archivist, App Development, Engineer",
+    description: "Working out of the IBC in Dallas for DAZN using EVS to create a curated feed delivered to DAZNs worldwide galleries to assist in their FIFA World Cup productions, creating a workflow for recording and archiving all world feed matches for FIFA+ on DAZN, training other on site staff in EVS operation, general engineering support for on site production, handling all of the DAZN Japan LiveU production requirements including handoff to other broadcasters",
+    tags: ["EVS Operation", "Recording, Ingest & Archiving", "Global Collaboration"],
+  },
+  {
     title: "Expand DAZN Broadcast Engineering Support to Hyderabad",
     role: "Training & Launch Support",
     description: "Led a five-week training and knowledge transfer programme in Hyderabad, India; upskilling a newly established support engineering team in transmission operations and broadcast workflows. Responsible for signing off on the transmission infrastructure build, ensuring the team and systems met DAZN Group's operational standards prior to go-live.",
-    tags: ["Training", "New Build Sign Off ", "Facility Launch"],
+    tags: ["Training", "New Build Sign Off", "Facility Launch"],
   },
   {
     title: "Portadown Elim Church Broadcast Infrastructure Upgrade",

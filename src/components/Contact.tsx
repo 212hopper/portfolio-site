@@ -248,7 +248,7 @@ export default function Contact() {
           © {new Date().getFullYear()} Hopper Media. All rights reserved.
         </p>
         <p className="text-[#888888] text-sm">
-          Hopper Media
+          Website designed with some Vibe Coding assistance
         </p>
       </motion.div>
     </section>

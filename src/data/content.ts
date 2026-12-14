@@ -34,15 +34,15 @@ export const skills = [
 
 export const experience = [
   {
-    company: "DAZN Engineering, Leeds UK",
-    role: "Senior Broadcast Engineer",
+    company: "DAZN Broadcast Engineering, Leeds UK",
+    role: "Senior Broadcast Support Engineer",
     period: "2023 — Present",
     description: "A senior technical role focused on maintaining the reliability and quality of DAZN's live and on-demand broadcast output, with a strong emphasis on leadership, problem-solving, and operational excellence.",
     current: true,
   },
   {
     company: "DAZN Operations, Leeds UK",
-    role: "Senior Transmission Controller / Transmission Operations Lead",
+    role: "Senior Transmission Controller & Operations Lead",
     period: "2019 — 2023",
     description: "A leadership role within transmission operations, responsible for the performance and reliability of broadcast output while managing and developing a team of controllers.",
     current: false,
@@ -87,7 +87,7 @@ export const experience = [
 export const projects = [
   {
     title: "FIFA World Cup 2026 - DAZN",
-    role: "EVS Operation, Archivist, App Development, Engineer",
+    role: "EVS Operation, Archivist, App Development, Broadcast Engineer",
     description: "Working out of the IBC in Dallas for DAZN using EVS to create a curated feed delivered to DAZNs worldwide galleries to assist in their FIFA World Cup productions, creating a workflow for recording and archiving all world feed matches for FIFA+ on DAZN, training other on site staff in EVS operation, general engineering support for on site production, handling all of the DAZN Japan LiveU production requirements including handoff to other broadcasters",
     tags: ["EVS Operation", "Recording, Ingest & Archiving", "Global Collaboration"],
   },
@@ -100,9 +100,15 @@ export const projects = [
   {
     title: "Portadown Elim Church Broadcast Infrastructure Upgrade",
     role: "Design & Delivery",
-    description: "Designed and delivered a complete broadcast infrastructure installation for Portadown Elim Church, encompassing a six-camera setup, sound console, vision mixing and video matrix. Project completed on time and within budget, demonstrating strong end-to-end project management and technical integration skills.",
+    description: "Designed and delivered a complete broadcast infrastructure installation for Portadown Elim Church, encompassing a six-camera setup, sound console, lighting infrastructure upgrade, vision mixing and video matrix. Project completed on time and within budget, demonstrating strong end-to-end project management and technical integration skills.",
     tags: ["Broadcast Design", "Installation", "Project Management"],
   },
+  {
+    title: "Touring Multi Skilled Operator for Various Music Artists",
+    role: "Front of House / Monitor Sound Operation, Camera Operation, Vision Mixing, Rigging & Technical Architecture Design",
+    description: "Have travelled throughout UK & Europe with various musical artists as part of their touring productions in multiple roles across the AV space from initial conversations about requirements through to final delivery and operation including managing crew and working with local adhoc additional crews.",
+    tags: ["Audio Engineering", "IMAG Production", "Infrastructure Design & Delivery", "Crew Management"],
+  }, 
   {
     title: "Nikon Capture Kings, Ireland",
     role: "Back to Back Champion",
